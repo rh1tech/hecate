@@ -1,0 +1,43 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "hecate",
+  "name": "Hecate",
+  "category": "os",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "none",
+  "text": {
+    "en": {
+      "excerpt": "Connects a USB keyboard and mouse to a computer that only has PS/2.",
+      "summary": "Connects a USB keyboard and mouse to a computer that only has PS/2. Runs on an RP2040."
+    },
+    "ru": {
+      "excerpt": "Подключает USB-клавиатуру и мышь к компьютеру, у которого есть только PS/2.",
+      "summary": "Подключает USB-клавиатуру и мышь к компьютеру, у которого есть только PS/2. Работает на RP2040."
+    },
+    "uk": {
+      "excerpt": "Під’єднує USB-клавіатуру та мишу до комп’ютера, у якого є лише PS/2.",
+      "summary": "Під’єднує USB-клавіатуру та мишу до комп’ютера, у якого є лише PS/2. Працює на RP2040."
+    },
+    "be": {
+      "excerpt": "Падключае USB-клавіятуру і мыш да камп’ютара, у якога ёсць толькі PS/2.",
+      "summary": "Падключае USB-клавіятуру і мыш да камп’ютара, у якога ёсць толькі PS/2. Працуе на RP2040."
+    },
+    "de": {
+      "excerpt": "Verbindet USB-Tastatur und -Maus mit einem Computer, der nur PS/2 hat.",
+      "summary": "Verbindet USB-Tastatur und -Maus mit einem Computer, der nur PS/2 hat. Läuft auf einem RP2040."
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "hecate",
+      "title": "Hecate",
+      "description": "USB-to-PS/2 keyboard and mouse converter firmware for the RP2040: modern USB keyboards and mice, presented to a vintage host as PS/2 devices. It runs on the Hecate bridge board and on FRANK's RP2040-Zero USB-to-PS/2 helper.",
+      "launcher": false
+    }
+  ],
+  "video": []
+}
