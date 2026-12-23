@@ -11,23 +11,53 @@
   "text": {
     "en": {
       "excerpt": "Connects a USB keyboard and mouse to a computer that only has PS/2.",
-      "summary": "Connects a USB keyboard and mouse to a computer that only has PS/2. Runs on an RP2040."
+      "summary": "Connects a USB keyboard and mouse to a computer that only has PS/2. Runs on an RP2040.",
+      "highlights": [
+        "Three USB ports at once; hubs work too.",
+        "Every key, any number at once, and the Lock lights.",
+        "Mouse with a wheel and up to five buttons.",
+        "Works on a Raspberry Pi Pico, an RP2040-Zero or the Hecate board."
+      ]
     },
     "ru": {
       "excerpt": "Подключает USB-клавиатуру и мышь к компьютеру, у которого есть только PS/2.",
-      "summary": "Подключает USB-клавиатуру и мышь к компьютеру, у которого есть только PS/2. Работает на RP2040."
+      "summary": "Подключает USB-клавиатуру и мышь к компьютеру, у которого есть только PS/2. Работает на RP2040.",
+      "highlights": [
+        "Три порта USB сразу; хабы тоже работают.",
+        "Все клавиши, сколько угодно сразу, и индикаторы Lock.",
+        "Мышь с колесом и до пяти кнопок.",
+        "Работает на Raspberry Pi Pico, RP2040-Zero или плате Hecate."
+      ]
     },
     "uk": {
       "excerpt": "Під’єднує USB-клавіатуру та мишу до комп’ютера, у якого є лише PS/2.",
-      "summary": "Під’єднує USB-клавіатуру та мишу до комп’ютера, у якого є лише PS/2. Працює на RP2040."
+      "summary": "Під’єднує USB-клавіатуру та мишу до комп’ютера, у якого є лише PS/2. Працює на RP2040.",
+      "highlights": [
+        "Три порти USB одразу; хаби теж працюють.",
+        "Усі клавіші, скільки завгодно одразу, та індикатори Lock.",
+        "Миша з коліщатком і до п’яти кнопок.",
+        "Працює на Raspberry Pi Pico, RP2040-Zero або платі Hecate."
+      ]
     },
     "be": {
       "excerpt": "Падключае USB-клавіятуру і мыш да камп’ютара, у якога ёсць толькі PS/2.",
-      "summary": "Падключае USB-клавіятуру і мыш да камп’ютара, у якога ёсць толькі PS/2. Працуе на RP2040."
+      "summary": "Падключае USB-клавіятуру і мыш да камп’ютара, у якога ёсць толькі PS/2. Працуе на RP2040.",
+      "highlights": [
+        "Тры парты USB адразу; хабы таксама працуюць.",
+        "Усе клавішы, колькі заўгодна адразу, і індыкатары Lock.",
+        "Мыш з колам і да пяці кнопак.",
+        "Працуе на Raspberry Pi Pico, RP2040-Zero або плаце Hecate."
+      ]
     },
     "de": {
       "excerpt": "Verbindet USB-Tastatur und -Maus mit einem Computer, der nur PS/2 hat.",
-      "summary": "Verbindet USB-Tastatur und -Maus mit einem Computer, der nur PS/2 hat. Läuft auf einem RP2040."
+      "summary": "Verbindet USB-Tastatur und -Maus mit einem Computer, der nur PS/2 hat. Läuft auf einem RP2040.",
+      "highlights": [
+        "Drei USB-Anschlüsse zugleich; Hubs gehen auch.",
+        "Alle Tasten, beliebig viele zugleich, und die Lock-Lämpchen.",
+        "Maus mit Rad und bis zu fünf Tasten.",
+        "Läuft auf Raspberry Pi Pico, RP2040-Zero oder der Hecate-Platine."
+      ]
     }
   },
   "screenshots": [],
