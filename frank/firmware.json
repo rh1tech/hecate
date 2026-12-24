@@ -60,7 +60,9 @@
       ]
     }
   },
-  "screenshots": [],
+  "screenshots": [
+    "screens/screen1.png"
+  ],
   "entries": [
     {
       "id": "hecate",
